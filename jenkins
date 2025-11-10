@@ -1,0 +1,23 @@
+pipeline {
+    agent any
+
+    stages {
+        stage('Checkout'){
+           steps{
+               git branch: 'main',url:'https://github.com/studentmaterial02-create/first_repo/new/main'
+           }
+        }
+    
+       stage('Build'){
+           steps {
+               echo "Building..."
+           }
+       }   
+
+       stage('Test) {
+           steps {
+               echo "Testing..."
+           }
+       }
+    }
+}
